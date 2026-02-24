@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - The Empathy Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">🎤 Empathy Engine</h1>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="about-section">
+                <h2>About The Empathy Engine</h2>
+                
+                <div class="about-content">
+                    <h3>Vision</h3>
+                    <p>
+                        The Empathy Engine represents the next evolution in human-AI interaction. While standard Text-to-Speech systems 
+                        are functional and accurate, they often lack the emotional resonance that builds genuine connection. Our vision is 
+                        to bridge that gap by giving AI a truly human voice—one that reflects the emotion behind the words.
+                    </p>
+
+                    <h3>How It Works</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Text Analysis</h4>
+                                <p>You provide the text you want to synthesize.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Emotion Detection</h4>
+                                <p>We use state-of-the-art transformers to detect fine-grained emotions in your text, including primary emotion and intensity.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Vocal Modulation</h4>
+                                <p>Based on the detected emotion, we dynamically adjust voice parameters like pitch, rate, and volume.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Audio Synthesis</h4>
+                                <p>Your emotionally-aware audio is generated and ready to use.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Technology Stack</h3>
+                    <div class="tech-stack">
+                        <div class="tech-category">
+                            <h4>Backend</h4>
+                            <ul>
+                                <li><strong>Python</strong> - Core language</li>
+                                <li><strong>Flask</strong> - Web framework</li>
+                                <li><strong>Hugging Face Transformers</strong> - Emotion detection</li>
+                                <li><strong>pyttsx3</strong> - Text-to-speech engine</li>
+                            </ul>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Frontend</h4>
+                            <ul>
+                                <li><strong>HTML5</strong> - Markup</li>
+                                <li><strong>CSS3</strong> - Styling</li>
+                                <li><strong>JavaScript</strong> - Interactivity</li>
+                                <li><strong>Fetch API</strong> - Server communication</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>Emotion Categories</h3>
+                    <p>The system detects the following emotion categories:</p>
+                    <ul class="emotion-list">
+                        <li><strong>Positive/Happy:</strong> Enthusiastic, excited, joyful</li>
+                        <li><strong>Negative/Frustrated:</strong> Angry, fearful, sad, disgusted</li>
+                        <li><strong>Neutral:</strong> Factual, objective, even tone</li>
+                        <li><strong>Fine-grained:</strong> Surprise, concern, and more</li>
+                    </ul>
+
+                    <h3>Voice Modulation Parameters</h3>
+                    <p>The system adjusts these vocal parameters based on detected emotion:</p>
+                    <ul class="param-list">
+                        <li><strong>Rate:</strong> Speed of speech (slower for sadness, faster for joy)</li>
+                        <li><strong>Pitch:</strong> Tonal height (higher for positivity, lower for concern)</li>
+                        <li><strong>Volume:</strong> Sound intensity (varies with intensity of emotion)</li>
+                    </ul>
+
+                    <h3>Use Cases</h3>
+                    <ul class="use-cases">
+                        <li>Customer service bots that sound genuinely helpful and empathetic</li>
+                        <li>Automated announcements with appropriate emotional tone</li>
+                        <li>Educational content with engaging, emotionally-aware narration</li>
+                        <li>Accessibility features that better convey the author's intent</li>
+                        <li>Content creators seeking professional audio without expensive voice actors</li>
+                    </ul>
+
+                    <h3>Features</h3>
+                    <ul class="features">
+                        <li>✅ Real-time emotion detection</li>
+                        <li>✅ Fine-grained emotion classification (6+ emotions)</li>
+                        <li>✅ Dynamic vocal parameter modulation</li>
+                        <li>✅ Intensity-aware voice changes</li>
+                        <li>✅ Web interface for easy access</li>
+                        <li>✅ REST API for integration</li>
+                        <li>✅ CLI for batch processing</li>
+                        <li>✅ Audio playback and download</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 The Empathy Engine. Bringing emotional intelligence to AI-driven communication.</p>
+        </div>
+    </footer>
+</body>
+</html>
